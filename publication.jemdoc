@@ -2,6 +2,7 @@
 = Publications 
 [https://scholar.google.com/citations?user=M6u1tgUAAAAJ&hl=en \[Google Scholar\]]
 
+*(α-β)*: alphabetical order. *\**: equal contribution. 
 
 ~~~
 {Preprints}
@@ -11,8 +12,6 @@
 *Yanxiao Liu*, Cheuk Ting Li. Submitted to IEEE Transactions on Information Theory. 
 - [https://arxiv.org/pdf/2612.06325 New Generalization Bounds for Quantum Learning via f-Divergences and Maximal Leakage]\n 
 Zihe Zhou, Chun Hei Michael Shiu, *Yanxiao Liu*. 
-- [https://arxiv.org/pdf/2610.12034 An Improved Upper Bound on the Capacity of the Primitive Diamond Relay Channel]\n 
-*(α-β)* Deniz Gündüz, *Yanxiao Liu*, Yi Liu. 
 - [https://arxiv.org/pdf/2610.02251 Rank-Aware Speculative Sampling for Diffusion Draft Trees]\n 
 Marcello Bullo, *Yanxiao Liu*, Öykü Sıla Güner, Arpan Mukherjee, Deniz Gündüz.  
 - [https://arxiv.org/pdf/2609.21858 Watermarkable Multi-Draft Speculative Sampling via Poisson Processes]\n 
@@ -43,6 +42,8 @@ Shenghao Yang, Jun Ma, *Yanxiao Liu*. IEEE Transactions on Information Theory, M
 
 ~~~
 {Conference Papers}
+- [https://arxiv.org/pdf/2610.12034 An Improved Upper Bound on the Capacity of the Primitive Diamond Relay Channel]\n 
+*(α-β)* Deniz Gündüz, *Yanxiao Liu*, Yi Liu. 2027 IEEE Information Theory Workshop (ITW 2027)
 - [https://arxiv.org/pdf/2609.17691 Accelerating Diffusion Sampling via Speculative Draft Trees]\n 
 Marcello Bullo, *Yanxiao Liu*, Öykü Sıla Güner, Arpan Mukherjee, Deniz Gündüz.  The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027)
 - [https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11654100 On the Generalization Error of Differentially Private Algorithms via Typicality]\n 
