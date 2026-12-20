@@ -17,16 +17,16 @@ Email 2: yanxiaoliu \[at\] link.cuhk.edu.hk \n
 
 ~~~
 {ISIT 2027 Workshop}
-We are organizing a workshop at ISIT 2027 in Sorrento, Italy, on Sunday, June 27, 2027, titled *Trustworthy AI via Information Theory*, both archival and non-archival submissions are welcome! 
+We are organizing a workshop at ISIT 2027 in Sorrento, Italy, on Sunday, June 27, 2027, titled *Trustworthy AI via Information Theory*. Authors may opt for either archival or non-archival submission. :)
 
-Please see our [https://taiit-p3.github.io/ website], more information will come soon. 
+Please see our [https://taiit-p3.github.io/ website], more information will come soon! 
 ~~~
 
 
 
 == About me
 
-I am currently a postdoctoral research associate at Imperial College London, working with Professor [https://www.imperial.ac.uk/information-processing-and-communications-lab/people/deniz/ Deniz Gündüz] in [https://www.imperial.ac.uk/information-processing-and-communications-lab/people/yanxiao-liu/ Information Processing and Communications Lab].
+I am currently a postdoctoral researcher at Imperial College London, working with Professor [https://www.imperial.ac.uk/information-processing-and-communications-lab/people/deniz/ Deniz Gündüz] in [https://www.imperial.ac.uk/information-processing-and-communications-lab/people/yanxiao-liu/ Information Processing and Communications Lab].
 
 I received my Ph.D. degree from The Chinese University of Hong Kong in 2025, advised by Professor [https://staff.ie.cuhk.edu.hk/~ctli Cheuk Ting Li] and Professor [https://www.ie.cuhk.edu.hk/people/raymond.shtml Raymond W. Yeung]. 
 
@@ -36,8 +36,8 @@ I received my B.Eng. degree in Electronic Information Engineering and minor degr
 
 == Research
 My research lies at the intersection of information theory and trustworthy machine learning.
-I develop new information-theoretic techniques and apply them to problems in modern AI, including distributed learning, generative-model samplinge and LLM watermarking and alignment.
-I am always happy to explore new ideas and collaborations, so please feel free to reach out.
+I develop new information-theoretic techniques and apply them to problems in modern AI, including distributed learning, generative model sampling, and LLM watermarking and alignment.
+I am always happy to explore new ideas and collaborations, so please feel free to reach out. 
 
 == Awards
 - UKRI AI Research Resource Gateway Award (2026)
@@ -88,7 +88,7 @@ Reviewer:
 
 
 == News 
-- Dec 2026: Four papers are accepted to ICLR 2027. 
+- Dec 2026: Four papers are accepted to ICLR 2027, on [https://arxiv.org/pdf/2609.21899  LLM Alignment], [https://openreview.net/forum?id=FpZcpaYXxl LLM Speculation with Watermark], [https://arxiv.org/abs/2607.03392 Compression and Privacy of Images], and [https://arxiv.org/pdf/2610.02251 Speculative Diffusion].
 - Dec 2026: One paper on [https://arxiv.org/pdf/2610.12034 Primitive Relay Channel] has been accepted to ITW 2027. 
 - Dec 2026: One paper on [https://arxiv.org/pdf/2609.17691 Speculative Diffusion] has been accepted to AAAI 2027. 
 - Oct 2026: I'm invited to give a talk at Eindhoven University of Technology on October 27. 
